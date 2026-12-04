@@ -228,7 +228,7 @@ I build secure, scalable backend systems — and I like to understand how those 
 
 ### 🙋 Personal Portfolio | [hossamali.com](https://hossamali.com)
 
-> My bilingual (Arabic / English) site: case studies, a blog, live GitHub activity and recommendations. Laravel 13, Livewire 4 and Tailwind 4, with a 2FA admin, a strict CSP and push-to-deploy from GitHub Actions. Repo: [**hossamali.com**](https://github.com/HossamAli999/hossamali.com)
+> My bilingual (Arabic / English) site: case studies, a blog, live GitHub activity and recommendations. Laravel 13, Livewire 4 and Tailwind 4, with a 2FA admin, a strict CSP and push-to-deploy from GitHub Actions.
 
 <a href="https://hossamali.com"><img src="./assets/projects/portfolio.jpg" alt="hossamali.com home page" width="100%" /></a>
 
