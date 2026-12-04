@@ -5,7 +5,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=FF2D20&center=true&vCenter=true&width=640&lines=Building+secure%2C+scalable+Laravel+backends;Designing+clean+REST+APIs+%26+auth+systems;Investigating+logs+like+a+security+analyst;Open+for+freelance+backend+work+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <p>
-  <a href="https://hossamali.me"><img src="https://img.shields.io/badge/Portfolio-hossamali.me-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://hossamali.com"><img src="https://img.shields.io/badge/Portfolio-hossamali.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/hossamali6"><img src="https://img.shields.io/badge/LinkedIn-hossamali6-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/hossamali66"><img src="https://img.shields.io/badge/X-@hossamali66-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:hossam.anber6@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -226,9 +226,11 @@ I build secure, scalable backend systems — and I like to understand how those 
 
 ---
 
-### 🙋 Personal Portfolio | [hossamali.me](https://hossamali.me)
+### 🙋 Personal Portfolio | [hossamali.com](https://hossamali.com)
 
-<a href="https://hossamali.me"><img src="./assets/projects/portfolio.jpg" alt="Portfolio website" width="100%" /></a>
+> My bilingual (Arabic / English) site: case studies, a blog, live GitHub activity and recommendations. Laravel 13, Livewire 4 and Tailwind 4, with a 2FA admin, a strict CSP and push-to-deploy from GitHub Actions. Repo: [**hossamali.com**](https://github.com/HossamAli999/hossamali.com)
+
+<a href="https://hossamali.com"><img src="./assets/projects/portfolio.jpg" alt="hossamali.com home page" width="100%" /></a>
 
 ---
 
